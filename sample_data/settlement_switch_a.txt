@@ -1,0 +1,7 @@
+SWITCH A - DAILY SETTLEMENT FORM (FICTIONAL)
+SETTLEMENT DATE : 2026-09-14
+MEMBER          : DEMOPAY ACQUIRER
+------------------------------------------------------------------------
+DESCRIPTION                      DEBIT           CREDIT          BALANCE
+TOTAL PAYMENT                     0.00    94,289,000.00    94,289,000.00
+NET SETTLEMENT                    0.00    94,289,000.00    94,289,000.00
